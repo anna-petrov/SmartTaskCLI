@@ -12,3 +12,25 @@ The tool focuses on a simple workflow:
 Tasks are stored in a local JSON file in the current directory so the project stays lightweight and easy to move around.
 
 This repository is a personal side project and is not intended to be a fully polished task manager. It is mainly a playground for trying out small ideas around CLI ergonomics and local persistence.
+
+## Usage sketch
+
+After installing the package in an environment that has Python 3.9 or newer, the CLI can be invoked as `task`.
+
+Examples:
+
+```bash
+# Add a simple task
+task add "write a small script" --tag dev --priority high
+
+# List only open items
+task list
+
+# Include completed entries as well
+task list --all
+
+# Mark one item as done
+task done 1
+```
+
+The command currently writes to a `tasks.json` file in the working directory. There is intentionally no sync or network integration.
