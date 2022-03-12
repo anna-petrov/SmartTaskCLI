@@ -34,3 +34,13 @@ task done 1
 ```
 
 The command currently writes to a `tasks.json` file in the working directory. There is intentionally no sync or network integration.
+
+## Future ideas
+
+A few rough notes for later:
+
+- Optional due dates on tasks
+- A very small "today" view
+- Maybe a way to archive older items
+
+This is intentionally a slow-paced side project, so none of these are promises.
